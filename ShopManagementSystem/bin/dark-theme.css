@@ -1,0 +1,20 @@
+.root {
+    -fx-base: #2b2b2b;
+    -fx-background: #2b2b2b;
+    -fx-text-fill: #eaeaea;
+    -fx-font-family: "Segoe UI";
+}
+
+.label, .text, .text-field, .password-field, .button {
+    -fx-text-fill: #eaeaea;
+}
+
+.table-view {
+    -fx-background-color: #333333;
+    -fx-control-inner-background: #131212;
+    -fx-table-cell-border-color: transparent;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #3a7bd5; /* highlight */
+}
